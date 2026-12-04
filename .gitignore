@@ -1,0 +1,21 @@
+# 가상환경 · PyCharm 설정
+.venv/
+venv/
+.idea/
+
+# 파이썬 · 노트북 임시 파일
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# 예제 데이터와 실행 결과 (용량이 큼 → 저장소에 안 올림)
+chap*/data/
+*.pth
+*.pt
+*.ckpt
+*.vec
+*.bin
+runs/
+lightning_logs/
+chap08/img/
+MNIST_DATA/
